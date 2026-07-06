@@ -1,0 +1,276 @@
+/* ===========================
+   IMPORT FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+html, body, [class*="css"]{
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp{
+    background: linear-gradient(135deg,#0F172A,#111827,#1E293B);
+    color:white;
+}
+
+/* Hide Streamlit Branding */
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* ===========================
+ HERO SECTION
+=========================== */
+
+.hero{
+
+background:linear-gradient(135deg,#2563EB,#4F46E5);
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0px 8px 25px rgba(0,0,0,.35);
+
+margin-bottom:25px;
+
+}
+
+.hero-title{
+
+font-size:42px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.hero-sub{
+
+font-size:18px;
+
+color:#E5E7EB;
+
+}
+
+/* ===========================
+ KPI CARDS
+=========================== */
+
+.metric-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+padding:20px;
+
+border-radius:18px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.15);
+
+transition:0.35s;
+
+box-shadow:0 5px 20px rgba(0,0,0,.25);
+
+}
+
+.metric-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0px 10px 30px rgba(0,0,0,.45);
+
+}
+
+.metric-title{
+
+font-size:18px;
+
+color:#CBD5E1;
+
+}
+
+.metric-value{
+
+font-size:38px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+/* ===========================
+ SECTION TITLE
+=========================== */
+
+.section{
+
+font-size:30px;
+
+font-weight:700;
+
+color:white;
+
+margin-top:20px;
+
+margin-bottom:15px;
+
+}
+
+/* ===========================
+ PREDICTION BOX
+=========================== */
+
+.good-box{
+
+background:#DCFCE7;
+
+padding:25px;
+
+border-left:10px solid #16A34A;
+
+border-radius:15px;
+
+color:#065F46;
+
+font-size:28px;
+
+font-weight:bold;
+
+}
+
+.bad-box{
+
+background:#FEE2E2;
+
+padding:25px;
+
+border-left:10px solid #DC2626;
+
+border-radius:15px;
+
+color:#7F1D1D;
+
+font-size:28px;
+
+font-weight:bold;
+
+}
+
+/* ===========================
+ INFO CARD
+=========================== */
+
+.info-card{
+
+background:rgba(255,255,255,.05);
+
+padding:18px;
+
+border-radius:15px;
+
+border:1px solid rgba(255,255,255,.08);
+
+margin-bottom:15px;
+
+}
+
+/* ===========================
+ TABLE
+=========================== */
+
+[data-testid="stDataFrame"]{
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+/* ===========================
+ BUTTON
+=========================== */
+
+.stButton>button{
+
+background:linear-gradient(135deg,#2563EB,#3B82F6);
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+padding:10px 30px;
+
+border:none;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+background:linear-gradient(135deg,#1D4ED8,#2563EB);
+
+transform:scale(1.03);
+
+}
+
+/* ===========================
+ INPUT BOX
+=========================== */
+
+.stTextInput input{
+
+border-radius:10px;
+
+border:2px solid #2563EB;
+
+}
+
+/* ===========================
+ SIDEBAR
+=========================== */
+
+[data-testid="stSidebar"]{
+
+background:#111827;
+
+}
+
+/* ===========================
+ FOOTER
+=========================== */
+
+.footer{
+
+text-align:center;
+
+color:#CBD5E1;
+
+padding:20px;
+
+margin-top:50px;
+
+font-size:14px;
+
+}
